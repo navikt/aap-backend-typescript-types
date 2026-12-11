@@ -1,5 +1,11 @@
 # @navikt/aap-brev-typescript-types
 
+## 0.0.692
+
+### Patch Changes
+
+- ny versjon av typescript typer
+
 ## 0.0.691
 
 ### Patch Changes
